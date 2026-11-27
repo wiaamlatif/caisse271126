@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Toastr Implementation</title>
+    
+    <!-- 1. Include Toastr CSS -->
+    <link rel="stylesheet" href="https://cloudflare.com" />
+</head>
+<body>
+
+    <h1>Toastr.js Quick Start</h1>
+    <button onclick="showSuccess()">Success Toast</button>
+    <button onclick="showError()">Error Toast</button>
+    <button onclick="showInfo()">Info Toast</button>
+    <button onclick="showWarning()">Warning Toast</button>
+
+    <!-- 2. Include jQuery (REQUIRED by Toastr) -->
+    <script src="https://jquery.com"></script>
+    
+    <!-- 3. Include Toastr JS -->
+    <script src="https://cloudflare.com"></script>
+
+    <!-- 4. Trigger Toastr notifications -->
+    <script>
+        // Global configurations (Optional)
+        toastr.options = {
+            "closeButton": true,
+            "progressBar": true,
+            "positionClass": "toast-top-right",
+            "timeOut": "3000",
+            "extendedTimeOut": "1000"
+        };
+
+        function showSuccess() {
+            // Basic syntax: toastr.success('Message', 'Title')
+            toastr.success('Your changes have been saved!', 'Success');
+        }
+
+        function showError() {
+            toastr.error('Something went wrong. Try again.', 'Error');
+        }
+
+        function showInfo() {
+            toastr.info('Here is some important information.', 'Info');
+        }
+
+        function showWarning() {
+            toastr.warning('Your session is about to expire.', 'Warning');
+        }
+    </script>
+</body>
+</html>
+

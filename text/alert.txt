@@ -1,0 +1,17 @@
+Plutôt que l'alerte brute du navigateur,
+ beaucoup de développeurs utilisent des bibliothèques
+  comme SweetAlert2 ou AlertifyJS pour afficher
+   des fenêtres pop-up plus esthétiques pilotées par PHP :
+
+   <?php
+echo '<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>';
+echo '<script>
+    Swal.fire({
+        title: "Succès",
+        text: "Données sauvegardées !",
+        icon: "success"
+    });
+</script>';
+?>
+
+   
